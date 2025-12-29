@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelnTo - A Landing Page Inspired by Web Dev Daily</title>
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="page-wrapper">
+        <button class="btn--menu">
+          <span><i class="fa-solid fa-bars"></i></span>
+        </button>
+        <a class="logo" href="#">
+          <span><i class="fa-solid fa-plane-departure"></i></span>
+          <p>TravelnTo</p>
+        </a>
+        <nav class="main-nav">
+          <ul class="main-nav__list">
+            <li class="main-nav__list-item"><a href="#">Home</a></li>
+            <li class="main-nav__list-item"><a href="#">about us</a></li>
+            <li class="main-nav__list-item"><a href="#">Destinations</a></li>
+            <li class="main-nav__list-item"><a href="#">tours</a></li>
+            <li class="main-nav__list-item"><a href="#">blog</a></li>
+          </ul>
+        </nav>
+        <button class="btn--cta">
+          book now <span><i class="fa-solid fa-paper-plane"></i></span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="banner">
+        <div class="page-header">
+          <div class="banner__text-content">
+            <h1 class="banner__title">
+              Discover the best and lovely places to explore
+            </h1>
+            <p class="banner__text">
+              Plan and book your next trip with us! We make the process as
+              smooth as possible for our customers. You get to worry less, and
+              enjoy a lot more!
+            </p>
+
+            <form class="form" action="#">
+              <fieldset>
+                <legend>Find your next adventure</legend>
+                <div class="form__group">
+                  <label for="search">Where</label>
+                  <input
+                    type="search"
+                    name="search"
+                    id="search-input"
+                    required
+                  />
+                  <span class="form__group__icon"
+                    ><i class="fa-regular fa-compass"></i
+                  ></span>
+                </div>
+                <div class="form__group">
+                  <label for="date">Date</label>
+                  <!-- need to update the date picker so the min date is always current date -->
+                  <input
+                    type="date"
+                    name="date"
+                    id="date-input"
+                    required
+                    min="2025-12-28"
+                  />
+                  <span class="form__group__icon">
+                    <i class="fa-regular fa-calendar-days"></i>
+                  </span>
+                </div>
+              </fieldset>
+              <button class="btn--form" type="submit">
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                <span class="btn-text">search</span>
+              </button>
+            </form>
+          </div>
+          <div class="banner__image">
+            <img
+              src="https://images.unsplash.com/photo-1519451241324-20b4ea2c4220?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Njd8fHRyYXZlbHxlbnwwfHwwfHx8MA%3D%3D"
+              alt="Image from unsplash, a boat on the river, with mountainous views"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p><small>TravelnTo &copy; 2025</small></p>
+    </footer>
+  </body>
+</html>
